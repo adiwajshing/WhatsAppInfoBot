@@ -1,5 +1,5 @@
 
-import he from 'he'
+import he from 'turbo-he'
 import mustache from 'mustache'
 
 export const parseTemplate = (text: string, params: {[_: string]: any}) => {
